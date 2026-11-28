@@ -136,9 +136,29 @@
     "t": "text",
     "x": 20,
     "y": 200,
-    "text": "수정되는 Shipment 3개",
+    "text": "부분 취소 2건 · 남는 Shipment 2개",
     "cls": "muted",
     "anchor": "start"
+  },
+  {
+    "t": "path",
+    "d": "M416,64 L426,74 M426,64 L416,74",
+    "cls": "accent"
+  },
+  {
+    "t": "path",
+    "d": "M442,64 L452,74 M452,64 L442,74",
+    "cls": "accent"
+  },
+  {
+    "t": "path",
+    "d": "M468,64 L478,74 M478,64 L468,74",
+    "cls": "accent"
+  },
+  {
+    "t": "path",
+    "d": "M559,15 L565,21 M565,15 L559,21",
+    "cls": "accent"
   },
   {
     "t": "line",
@@ -169,7 +189,7 @@
     "x": 340,
     "y": 69.0,
     "text": "A · 창고 1",
-    "cls": "strong",
+    "cls": "muted",
     "anchor": "start"
   },
   {
@@ -178,13 +198,8 @@
     "y": 58,
     "w": 22,
     "h": 22,
-    "cls": "accent",
+    "cls": "node",
     "rx": 3
-  },
-  {
-    "t": "path",
-    "d": "M416,64 L426,74 M426,64 L416,74",
-    "cls": "accent"
   },
   {
     "t": "rect",
@@ -192,13 +207,8 @@
     "y": 58,
     "w": 22,
     "h": 22,
-    "cls": "accent",
+    "cls": "node",
     "rx": 3
-  },
-  {
-    "t": "path",
-    "d": "M442,64 L452,74 M452,64 L442,74",
-    "cls": "accent"
   },
   {
     "t": "rect",
@@ -206,28 +216,15 @@
     "y": 58,
     "w": 22,
     "h": 22,
-    "cls": "accent",
+    "cls": "node",
     "rx": 3
-  },
-  {
-    "t": "path",
-    "d": "M468,64 L478,74 M478,64 L468,74",
-    "cls": "accent"
-  },
-  {
-    "t": "text",
-    "x": 496,
-    "y": 69.0,
-    "text": "전량 취소",
-    "cls": "accent",
-    "anchor": "start"
   },
   {
     "t": "text",
     "x": 340,
     "y": 113.0,
     "text": "B · 창고 2",
-    "cls": "muted",
+    "cls": "strong",
     "anchor": "start"
   },
   {
@@ -236,8 +233,13 @@
     "y": 102,
     "w": 22,
     "h": 22,
-    "cls": "node",
+    "cls": "accent",
     "rx": 3
+  },
+  {
+    "t": "path",
+    "d": "M416,108 L426,118 M426,108 L416,118",
+    "cls": "accent"
   },
   {
     "t": "rect",
@@ -245,15 +247,28 @@
     "y": 102,
     "w": 22,
     "h": 22,
-    "cls": "node",
+    "cls": "accent",
     "rx": 3
+  },
+  {
+    "t": "path",
+    "d": "M442,108 L452,118 M452,108 L442,118",
+    "cls": "accent"
+  },
+  {
+    "t": "text",
+    "x": 496,
+    "y": 113.0,
+    "text": "전량 취소",
+    "cls": "accent",
+    "anchor": "start"
   },
   {
     "t": "text",
     "x": 340,
     "y": 157.0,
     "text": "C · 창고 3",
-    "cls": "muted",
+    "cls": "strong",
     "anchor": "start"
   },
   {
@@ -262,14 +277,27 @@
     "y": 146,
     "w": 22,
     "h": 22,
-    "cls": "node",
+    "cls": "accent",
     "rx": 3
+  },
+  {
+    "t": "path",
+    "d": "M416,152 L426,162 M426,152 L416,162",
+    "cls": "accent"
+  },
+  {
+    "t": "text",
+    "x": 496,
+    "y": 157.0,
+    "text": "전량 취소",
+    "cls": "accent",
+    "anchor": "start"
   },
   {
     "t": "text",
     "x": 340,
     "y": 200,
-    "text": "수정되는 Shipment 1개 · 전량 취소",
+    "text": "부분 취소 0건 · 남는 Shipment 1개",
     "cls": "accent",
     "anchor": "start"
   },
