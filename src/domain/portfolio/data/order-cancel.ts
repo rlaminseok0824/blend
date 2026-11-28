@@ -116,7 +116,7 @@ export const orderCancel: PortfolioProject = {
       bullets: [
         '부분 수량 취소를 새로 고안, 취소 수량을 여러 창고의 Shipment 중 어디서 차감할지 **Plan** 단계에서 결정',
         '취소 수량을 용량, Shipment별 수량을 무게로 둔 **Knapsack** 문제로 정의',
-        '전량 취소되는 Shipment 조합을 우선 선택 → **수정되는 Shipment 최소화**',
+        '작은 Shipment부터 전량 취소되는 조합을 우선 선택 → 부분 취소 없이 **남는 Shipment 최소화**',
         '출고 건별 **최적의 창고 후보** 선택 후 WMS 호출',
       ],
       diagram: {
@@ -124,7 +124,7 @@ export const orderCancel: PortfolioProject = {
         id: 'cancel-knapsack',
         title: '3개 취소 요청 · Shipment A(3) B(2) C(1)',
         caption:
-          '개념도 · 단순 분배는 Shipment 3개를 모두 수정하지만, Knapsack으로 취소 수량에 맞는 조합을 고르면 Shipment 1개만 전량 취소하면 됨',
+          '개념도 · 단순 분배는 Shipment 3개를 모두 건드려 2개가 부분 취소로 남지만, Knapsack으로 B(2)+C(1) 조합을 고르면 두 Shipment를 전량 취소하고 A 1개만 그대로 남음',
         width: 640,
         height: 212,
         items: knapsack as CanvasItem[],
